@@ -1,0 +1,22 @@
+{
+  "name": "aws-org-reconciler",
+  "version": "1.0.0",
+  "description": "AWS CDK solution for reconciling DynamoDB with AWS Organizations",
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "tsc",
+    "cdk": "cdk",
+    "deploy": "cdk deploy",
+    "synth": "cdk synth",
+    "reconcile": "python manual.py reconcile",
+    "query": "python query.py"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "aws-cdk": "^2.110.0"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.110.0",
+    "constructs": "^10.3.0"
+  }
+}
